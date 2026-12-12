@@ -1,0 +1,5 @@
+{
+  "name": "limit-bar",
+  "owner": { "name": "FormelioDesigns" },
+  "plugins": [{ "name": "limit-bar", "source": "./" }]
+}

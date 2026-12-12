@@ -1,0 +1,7 @@
+{
+  "name": "limit-bar",
+  "version": "1.0.0",
+  "author": { "name": "FormelioDesigns" },
+  "description": "Band über dem Eingabefeld: 5-Stunden-Limit, Wochenlimit mit Tagesbudget und Prognose, Füllstand des Kontextfensters",
+  "types": "./types/index.d.ts"
+}
